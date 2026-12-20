@@ -1,0 +1,88 @@
+{
+  "id": "sublevel",
+  "name": "Sublevel",
+  "business": "Sublevel Audio",
+  "description": "Sublevel Audio, a fictional label and collective of 26 club producers and DJs (Rotterdam and Montréal, since a 2016 basement Thursday night), selling royalty-free sample packs on a credits subscription (Starter, Producer, Label), a Booth tier of DJ tools (BPM and key finder, Camelot wheel, stem splitter, DJ edits and transitions), and single packs outright. The site is a black club room lit by one ember light and an indigo haze, with CSS-only record sleeves as its only imagery and previews that play like a deck.",
+  "niche": "A music sample site: sample packs for sale plus DJ tools; modern, sexy, sleek and simple",
+  "keyword": "music producer",
+  "category": "ecommerce",
+  "tags": [
+    "music",
+    "samples",
+    "dj",
+    "audio",
+    "producers",
+    "subscription",
+    "dark"
+  ],
+  "pages": [
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "Sublevel Audio · Sample packs and DJ tools for after dark",
+      "description": "Royalty-free sample packs from working club producers, plus a Camelot key finder, stem splitter and DJ edits. One credit per sound, yours forever."
+    },
+    {
+      "slug": "pricing",
+      "path": "/pricing/",
+      "title": "Pricing · Sublevel Audio",
+      "description": "Credits-based plans for royalty-free sample packs, a Booth tier for DJ tools, or single packs with no subscription. Credits roll over, and every sound is yours to keep."
+    },
+    {
+      "slug": "about",
+      "path": "/about/",
+      "title": "About · Sublevel Audio",
+      "description": "Sublevel is a label and collective of 26 club producers and DJs in Rotterdam and Montréal, making royalty-free sample packs and DJ tools since 2016."
+    },
+    {
+      "slug": "contact",
+      "path": "/contact/",
+      "title": "Contact · Sublevel Audio",
+      "description": "Write to Sublevel Audio about your account, a licence question, a pack pitch or the Booth. A producer reads every message, from Rotterdam and Montréal."
+    },
+    {
+      "slug": "blog",
+      "path": "/blog/",
+      "title": "Blog · Sublevel Audio",
+      "description": "Notes from the booth: how our producers build sample packs, prep DJ sets, mix in key and clear samples for release, written by the people who make the sounds."
+    },
+    {
+      "slug": "blog-post",
+      "path": null,
+      "title": "Booth notes · Sublevel Audio",
+      "description": "One note from the booth at Sublevel Audio: how a pack was built, how a set was prepped or how a sample clears for release, written by the producer whose name is on it."
+    }
+  ],
+  "palette": {
+    "accent": "#ff5a3c",
+    "tokens": {
+      "bg": "#08080a",
+      "bg-2": "#0f0f12",
+      "bg-3": "#16161a",
+      "bg-4": "#1e1e23",
+      "line": "#232329",
+      "line-2": "#34343c",
+      "text": "#f3f1ec",
+      "muted": "#a3a0a9",
+      "ember": "#ff5a3c",
+      "ember-hi": "#ff7a5f",
+      "on-ember": "#0b0b0d",
+      "haze": "#4636e0",
+      "lilac": "#9d92ff",
+      "bone": "#e8e2d6"
+    }
+  },
+  "fonts": [
+    "Funnel Display",
+    "Funnel Sans",
+    "Fragment Mono"
+  ],
+  "features": {
+    "credit": true,
+    "chatsy": true,
+    "slapform": true
+  },
+  "license": "free",
+  "status": "approved",
+  "version": "0.1.0"
+}
